@@ -1,0 +1,709 @@
+@font-face {
+  font-family: "Montserrat";
+  src: url("../fonts/Montserrat-ExtraLight.ttf");
+  font-weight: 200;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("../fonts/Montserrat-ExtraLightItalic.ttf");
+  font-weight: 200;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("../fonts/Montserrat-Regular.ttf");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("../fonts/Montserrat-Italic.ttf");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("../fonts/Montserrat-Medium.ttf");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("../fonts/Montserrat-MediumItalic.ttf");
+  font-weight: 500;
+  font-style: italic;
+}
+html {
+  -ms-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+}
+article,
+aside,
+footer,
+header,
+nav,
+section {
+  display: block;
+}
+h1 {
+  font-size: 30px;
+  margin: 10px 0;
+}
+figcaption,
+figure,
+main {
+  display: block;
+}
+hr {
+  box-sizing: content-box;
+  height: 0;
+  overflow: visible;
+}
+pre {
+  font-family: monospace, monospace;
+  font-size: 16px;
+}
+a {
+  background-color: transparent;
+  -webkit-text-decoration-skip: objects;
+}
+abbr[title] {
+  border-bottom: none;
+  text-decoration: underline;
+  text-decoration: underline dotted;
+}
+b,
+strong {
+  font-weight: inherit;
+  font-weight: bolder;
+}
+code,
+kbd,
+samp {
+  font-family: monospace, monospace;
+  font-size: 16px;
+}
+dfn {
+  font-style: italic;
+}
+mark {
+  background-color: #ff0;
+  color: #000;
+}
+small {
+  font-size: 80%;
+}
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+sub {
+  bottom: -5px;
+}
+sup {
+  top: -5px;
+}
+audio,
+video {
+  display: inline-block;
+}
+audio:not([controls]) {
+  display: none;
+  height: 0;
+}
+img {
+  border-style: none;
+}
+svg:not(:root) {
+  overflow: hidden;
+}
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: sans-serif;
+  font-size: 100%;
+  line-height: 1.15;
+  margin: 0;
+}
+button,
+input {
+  overflow: visible;
+}
+button,
+select {
+  text-transform: none;
+}
+button,
+html [type="button"],
+[type="reset"],
+[type="submit"] {
+  -webkit-appearance: button;
+}
+button::-moz-focus-inner,
+[type="button"]::-moz-focus-inner,
+[type="reset"]::-moz-focus-inner,
+[type="submit"]::-moz-focus-inner {
+  border-style: none;
+  padding: 0;
+}
+button:-moz-focusring,
+[type="button"]:-moz-focusring,
+[type="reset"]:-moz-focusring,
+[type="submit"]:-moz-focusring {
+  outline: 1px dotted ButtonText;
+}
+fieldset {
+  padding: 5px 12px 7px;
+}
+legend {
+  box-sizing: border-box;
+  color: inherit;
+  display: table;
+  max-width: 100%;
+  padding: 0;
+  white-space: normal;
+}
+progress {
+  display: inline-block;
+  vertical-align: baseline;
+}
+textarea {
+  overflow: auto;
+}
+[type="checkbox"],
+[type="radio"] {
+  box-sizing: border-box;
+  padding: 0;
+}
+[type="number"]::-webkit-inner-spin-button,
+[type="number"]::-webkit-outer-spin-button {
+  height: auto;
+}
+[type="search"] {
+  -webkit-appearance: textfield;
+  outline-offset: -2px;
+}
+[type="search"]::-webkit-search-cancel-button,
+[type="search"]::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  font: inherit;
+}
+details,
+menu {
+  display: block;
+}
+summary {
+  display: list-item;
+}
+canvas {
+  display: inline-block;
+}
+template,
+[hidden] {
+  display: none;
+}
+:root {
+  --color-background: #b1b1b1;
+  --color-marginBox: transparent;
+  --color-pageBox: grey;
+  --color-paper: white;
+  --color-baseline: red;
+  --font-texte: "Montserrat";
+  --font-titre: "Montserrat";
+  --weight-titre: 200;
+  --color-body: #222222;
+  --color-une: #222222;
+  --color-deux: #0f0e0f;
+  --color-gris: #c4c4c4;
+  --font-size: 11pt;
+  --font-lineHeight: 15pt;
+  --indent-block: 0;
+  --list-padding: 3mm;
+  --gutter: 5mm;
+  --page-margin-top: 13mm;
+  --page-margin-bottom: 22mm;
+  --page-margin-left: 13mm;
+  --page-margin-right: 7mm;
+  --specific-margin: calc(var(--page-margin-left) * 2);
+}
+.title-page header h1 {
+  font-size: 70px;
+}
+.book-authors {
+  font-size: calc(var(--font-size) * 1.5);
+}
+.copyrights-page {
+  margin-left: var(--page-margin-right);
+  margin-right: var(--page-margin-left);
+  margin-top: var(--page-margin-top);
+}
+.copyrights-page :is(.copyright-before, p, .copyright-after) {
+  font-size: calc(var(--font-size) * 0.8);
+  line-height: calc(var(--font-lineHeight) * 0.8);
+  text-align: center;
+}
+.copyrights-page header h1 {
+  display: none;
+}
+.copyright-before {
+  margin-top: var(--page-margin-top);
+}
+.isbn,
+.book-title {
+  font-weight: 500;
+}
+.book-copyrights {
+  margin: var(--font-lineHeight) 0;
+}
+.toc header h1 {
+  margin-bottom: calc(var(--font-lineHeight) * 3);
+  font-size: calc(var(--font-size) * 1.5);
+  text-align: left;
+  font-weight: var(--weight-titre);
+}
+.toc header h1,
+nav {
+  color: var(--color-une);
+}
+nav {
+  margin-left: 20px;
+}
+nav a {
+  background: none;
+  text-shadow: none;
+  font-size: var(--font-size);
+  font-style: normal;
+}
+nav a::after {
+  font-style: normal;
+  content: "" target-counter(attr(href), page);
+  display: inline-block;
+  float: right;
+  margin-right: -0.5mm;
+}
+nav ol li::marker {
+  font-size: var(--font-size);
+  display: block;
+}
+nav li {
+  margin-bottom: 8px;
+}
+nav ol li ol li::marker {
+  color: var(--color-paper);
+  content: " ";
+}
+#toc-ol ol {
+  margin-top: 6px;
+  margin-bottom: 15px;
+}
+html {
+  font-family: var(--font-texte);
+  font-weight: normal;
+  font-size: var(--font-size);
+  color: var(--color-body);
+  font-kerning: normal;
+  font-variant-ligatures: none;
+}
+p,
+li {
+  font-family: var(--font-texte);
+  font-size: var(--font-size);
+  line-height: var(--font-lineHeight);
+  text-align: justify;
+  text-indent: var(--indent-block);
+  padding: 0;
+  hyphens: auto;
+}
+p {
+  margin: 0 0 calc(var(--font-lineHeight) * 0.5);
+}
+a {
+  font-family: var(--font-titre);
+  color: var(--color-body);
+  text-decoration: none;
+  word-break: break-all;
+  font-style: italic;
+  background: linear-gradient(var(--color-une), var(--color-une)) no-repeat;
+  background-size: 100% 1pt;
+  background-position: 0 16px;
+  text-shadow: 16px 0 white, -16px 0 white;
+}
+strong {
+  font-weight: 600;
+}
+u {
+  border-bottom: 1px solid var(--color-une);
+  text-decoration: none;
+  padding-bottom: 0.4mm;
+}
+p:not(.copyrights-page p),
+h1,
+h2,
+h3,
+h4,
+nav {
+  margin-right: var(--specific-margin);
+}
+h1,
+h2,
+h3 {
+  font-family: var(--font-titre);
+  text-align: left;
+  font-weight: var(--weight-titre);
+}
+.chapter-number {
+  font-size: calc(var(--font-size) * 1.3);
+}
+.chapter header {
+  margin-bottom: calc(var(--font-lineHeight) * 8);
+}
+.chapter header h1 {
+  font-size: calc(var(--font-size) * 3.3);
+}
+h2 {
+  font-size: calc(var(--font-size) * 2.9);
+  margin-bottom: var(--font-lineHeight);
+}
+h2:not(header + h2) {
+  break-before: page;
+}
+h3 {
+  font-size: calc(var(--font-size) * 1.5);
+  margin-top: calc(var(--font-lineHeight) * 1.5);
+  margin-bottom: calc(var(--font-lineHeight) * 0.5);
+}
+.running-right,
+.running-left {
+  display: none;
+}
+ul,
+ol {
+  margin-bottom: calc(var(--font-size) * 2);
+  margin-top: var(--font-lineHeight);
+  margin-left: var(--list-padding);
+  padding-left: calc(var(--indent-block) - var(--list-padding));
+}
+ol {
+  margin-left: calc(var(--list-padding) * 2);
+}
+li {
+  padding-left: var(--list-padding);
+  break-inside: avoid;
+  margin: 0;
+}
+li,
+li p {
+  text-indent: 0;
+}
+li p {
+  margin-top: 4pt;
+  margin-bottom: 0;
+  text-align-last: left;
+}
+ul:not(#toc-ol) li::marker {
+  color: var(--color-une);
+  content: "•";
+}
+ol:not(#toc-ol) li::marker {
+  color: var(--color-une);
+}
+ul ul {
+  margin-top: calc(var(--font-lineHeight) * 0.5);
+  margin-bottom: calc(var(--font-lineHeight) * 0.5);
+}
+ul ul li::marker {
+  content: "-";
+}
+figure {
+  width: calc(var(--pagedjs-pagebox-width) * 0.5);
+  float: right;
+  text-indent: 0;
+  margin: 0 0 10px 0;
+  padding-left: var(--gutter);
+  break-inside: avoid;
+}
+img {
+  display: block;
+  margin: 0 auto;
+  width: 100%;
+  height: auto;
+}
+figcaption {
+  text-align: left;
+  font-family: var(--font-titre);
+  font-size: calc(var(--font-size) * 0.8);
+  line-height: 1.2;
+  margin-top: calc(var(--font-lineHeight) * 0.5);
+  font-style: italic;
+}
+p,
+li,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  widows: 2;
+  orphans: 2;
+}
+.chaptertitle,
+img,
+h1,
+h2,
+h3 {
+  break-inside: avoid;
+}
+h1 + h2,
+h1 + h3,
+h1 + h4,
+h1 + h5,
+h1 + h6,
+h2 + h2,
+h2 + h3,
+h2 + h4,
+h2 + h5,
+h2 + h6,
+h3 + h2,
+h3 + h3,
+h3 + h4,
+h3 + h5,
+h3 + h6,
+h4 + h2,
+h4 + h3,
+h4 + h4,
+h4 + h5,
+h4 + h6,
+h5 + h2,
+h5 + h3,
+h5 + h4,
+h5 + h5,
+h5 + h6,
+h6 + h2,
+h6 + h3,
+h6 + h4,
+h6 + h5,
+h6 + h6,
+h1 + p,
+h2 + p,
+h3 + p,
+h4 + p,
+h5 + p,
+h6 + p,
+h1 + ol,
+h2 + ol,
+h3 + ol,
+h4 + ol,
+h5 + ol,
+h6 + ol,
+h1 + ul,
+h2 + ul,
+h3 + ul,
+h4 + ul,
+h5 + ul,
+h6 + ul,
+li ul,
+li ol,
+h1 + figure,
+h2 + figure,
+h3 + figure,
+h4 + figure,
+h5 + figure,
+h6 + figure {
+  page-break-before: avoid;
+}
+h1 + p,
+h2 + p,
+h3 + p,
+h4 + p,
+h5 + p,
+h6 + p figure + p {
+  text-indent: 0;
+}
+[data-split-to] figure:first-child,
+[data-split-from] figure:first-child,
+[data-split-to] p:first-child,
+[data-split-to] h2:first-child,
+[data-split-to] h3:first-child {
+  margin-top: 0px;
+}
+@media screen {
+  body {
+    background-color: var(--color-background);
+  }
+  .pagedjs_pages {
+    display: flex;
+    width: calc(var(--pagedjs-width) * 2);
+    flex: 0;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    margin-bottom: 3em;
+  }
+  .pagedjs_page {
+    background-color: var(--color-paper);
+    box-shadow: 0 0 0 2px var(--color-pageBox);
+    margin: 0;
+    flex-shrink: 0;
+    flex-grow: 0;
+    margin-top: 10mm;
+  }
+  .pagedjs_first_page {
+    margin-left: var(--pagedjs-width);
+  }
+}
+h1.component-title {
+  string-set: title content(text);
+}
+@page {
+  margin-top: 13mm;
+  margin-bottom: 22mm;
+  margin-left: 13mm;
+  margin-right: 7mm;
+  size: 152mm 229mm;
+}
+@page :left {
+  @bottom-center {
+    content: counter(page);
+    font-size: calc(var(--font-size) * 0.7);
+    font-family: var(--font-titre);
+    text-align: right;
+    padding-right: var(--specific-margin);
+  }
+}
+@page :right {
+  @bottom-center {
+    content: string(title) "\2003""\2003"counter(page);
+    font-size: calc(var(--font-size) * 0.7);
+    font-family: var(--font-titre);
+    text-align: right;
+    padding-right: var(--specific-margin);
+  }
+}
+@page :blank {
+  @top-left-corner {
+    content: none;
+  }
+  @top-left {
+    content: none;
+  }
+  @top-center {
+    content: none;
+  }
+  @top-right {
+    content: none;
+  }
+  @top-right-corner {
+    content: none;
+  }
+  @right-top {
+    content: none;
+  }
+  @right-middle {
+    content: none;
+  }
+  @right-bottom {
+    content: none;
+  }
+  @bottom-right-corner {
+    content: none;
+  }
+  @bottom-right {
+    content: none;
+  }
+  @bottom-center {
+    content: none;
+  }
+  @bottom-left {
+    content: none;
+  }
+  @bottom-left-corner {
+    content: none;
+  }
+  @left-bottom {
+    content: none;
+  }
+  @left-middle {
+    content: none;
+  }
+  @left-top {
+    content: none;
+  }
+}
+.title-page {
+  page: page-titre;
+  font-family: var(--font-titre);
+}
+@page page-titre {
+  @bottom-right-corner {
+    content: none;
+  }
+  @bottom-left-corner {
+    content: none;
+  }
+  @bottom-center {
+    content: none;
+    border: none;
+  }
+}
+.copyrights-page {
+  page: copyrights;
+}
+@page copyrights {
+  @bottom-right-corner {
+    content: none;
+  }
+  @bottom-left-corner {
+    content: none;
+  }
+  @bottom-center {
+    content: none;
+    border: none;
+  }
+}
+.toc {
+  page: toc;
+  font-family: var(--font-titre);
+  color: var(--color-paper);
+}
+@page toc {
+  @bottom-right-corner {
+    content: none;
+  }
+  @bottom-left-corner {
+    content: none;
+  }
+  @bottom-center {
+    content: none;
+    border: none;
+  }
+}
+.chapter {
+  page: chapitre;
+  break-before: page;
+}
+@page chapitre:first {
+  @bottom-right-corner {
+    content: none;
+  }
+  @bottom-left-corner {
+    content: none;
+  }
+  @bottom-center {
+    content: none;
+    border: none;
+  }
+}
+
+/*# sourceMappingURL=maps/book.css.map */
