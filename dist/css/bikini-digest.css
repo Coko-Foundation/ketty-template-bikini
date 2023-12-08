@@ -1,3 +1,4 @@
+@charset "utf-8";
 @font-face {
   font-family: Montserrat;
   src: url("/fonts/Montserrat-ExtraLight.ttf");
@@ -638,7 +639,7 @@ h1.component-title {
 
 @page :right {
   @bottom-center {
-    content: string(title) "â€ƒ""â€ƒ"counter(page);
+    content: string(title) " "" "counter(page);
     font-size: calc(var(--font-size) * .7);
     font-family: var(--font-titre);
     text-align: right;
