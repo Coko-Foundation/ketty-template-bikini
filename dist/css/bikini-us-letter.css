@@ -388,6 +388,10 @@ nav li {
   margin-bottom: 8px;
 }
 
+nav li::marker {
+  content: attr(data-item-num) ". ";
+}
+
 nav ol li ol li::marker {
   color: var(--color-paper);
   content: " ";
@@ -434,6 +438,11 @@ blockquote p {
   margin: 0;
   font-size: .9em;
   line-height: normal;
+}
+
+blockquote a {
+  color: #fff;
+  text-decoration: underline;
 }
 
 a {
@@ -775,7 +784,10 @@ h1.component-title {
 
 .chapter {
   page: chapitre;
-  break-before: page;
+}
+
+section.chapter:not(.no-blank-page) {
+  break-before: right;
 }
 
 @page chapitre:first {

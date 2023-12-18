@@ -366,6 +366,11 @@ blockquote p {
   line-height: normal;
 }
 
+blockquote a {
+  color: #fff;
+  text-decoration: underline;
+}
+
 a {
   color: inherit;
   word-break: break-word;
