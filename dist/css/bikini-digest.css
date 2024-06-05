@@ -402,6 +402,10 @@ nav ol li ol li::marker {
   margin-bottom: 15px;
 }
 
+nav ol:not(#toc-ol) {
+  margin-left: 0px;
+}
+
 html {
   font-family: var(--font-texte);
   font-weight: normal;
