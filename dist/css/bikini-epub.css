@@ -397,13 +397,18 @@ h1, h2, h3 {
   font-family: Montserrat;
 }
 
-.chapter header {
+.chapter header, .part header {
   break-before: page;
   text-align: left;
 }
 
 .chapter-number {
   font-size: 1.2em;
+  font-weight: 200;
+}
+
+.part-number {
+  font-size: 2em;
   font-weight: 200;
 }
 
