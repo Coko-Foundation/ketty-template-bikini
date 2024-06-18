@@ -386,15 +386,18 @@ nav ol li::marker {
 
 nav li {
   margin-bottom: 8px;
+  text-align: left;
 }
 
 nav li::marker {
   content: attr(data-item-num) ". ";
 }
-
+nav span.name {
+  width: 25ch;
+  display: inline-flex;
+}
 nav ol li ol li::marker {
-  color: var(--color-paper);
-  content: " ";
+  content: attr(data-item-num) ". ";
 }
 
 #toc-ol ol {

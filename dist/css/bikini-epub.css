@@ -326,6 +326,7 @@ nav a {
 
 nav li {
   margin-bottom: .5em;
+  text-align: left;
 }
 
 #toc-ol ol {
