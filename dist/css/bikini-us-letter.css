@@ -496,13 +496,10 @@ h1, h1 strong, h2, h2 strong, h3, h3 strong {
 }
 
 h2 {
-  font-size: calc(var(--font-size) * 2.9);
+  font-size: calc(var(--font-size) * 2);
   margin-bottom: var(--font-lineHeight);
 }
 
-h2:not(header + h2) {
-  break-before: page;
-}
 
 h3 {
   font-size: calc(var(--font-size) * 1.5);
@@ -789,13 +786,11 @@ h1.component-title {
   }
 }
 
-section.part {
+.part {
   page: part;
-}
-
-section.part header {
   break-before: right;
 }
+
 
 @page part {
   @bottom-right-corner {
