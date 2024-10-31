@@ -22,6 +22,9 @@
         "trimSize": "5.5x8.5",
         "file": "bikini-digest.css"
       }
-    ]
+    ],
+    "web": {
+      "file": "bikini-web.css"
+    }
   }
 }
