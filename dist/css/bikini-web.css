@@ -532,3 +532,16 @@ p:has(code) {
   margin-top: 0em;
   margin-bottom: 0em;
 }
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+table, td, tr{ 
+  border: 1px solid var(--color-gris); 
+}
+
+td {
+  padding-inline: 5px;
+}
