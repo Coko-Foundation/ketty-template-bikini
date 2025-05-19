@@ -3,13 +3,21 @@
   "version": "0.0.1",
   "author": "Agathe Baëz",
   "license": "MIT",
-  "platform": "ketida", 
+  "platform": "ketida",
   "thumbnailFile": "bikini.png",
   "target": {
     "epub": {
       "file": "bikini-epub.css"
     },
     "pagedjs": [
+      {
+        "trimSize": "8.2x11.7",
+        "file": "bikini-A4.css"
+      },
+      {
+        "trimSize": "5.8x8.3",
+        "file": "bikini-A5.css"
+      },
       {
         "trimSize": "8.5x11",
         "file": "bikini-us-letter.css"
