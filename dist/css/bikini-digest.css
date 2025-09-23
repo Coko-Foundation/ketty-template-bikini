@@ -405,6 +405,22 @@ nav ol li ol li::marker {
   margin-bottom: 15px;
 }
 
+#toc-ol {
+  counter-reset: chapterCounter;
+}
+
+#toc-ol .toc-unnumbered::marker,
+#toc-ol .toc-part::marker {
+  content: '';
+}
+
+#toc-ol .toc-chapter {
+  counter-increment: chapterCounter;
+}
+#toc-ol .toc-chapter::marker {
+  content: counter(chapterCounter) ". ";
+}
+
 nav ol:not(#toc-ol) {
   margin-left: 0;
 }
