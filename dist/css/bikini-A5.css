@@ -445,6 +445,7 @@ nav ol li ol li::marker {
 
 nav ol:not(#toc-ol) {
   margin-left: 0;
+  padding-left: 5mm;
 }
 
 html {
